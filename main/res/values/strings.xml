@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Safety+</string>
+    <string name="permission_rationale">Precisamos da tua localizacao para mostrar o mapa e alertas perto de ti.</string>
+    <string name="open_settings">Abrir definicoes</string>
+    <string name="grant_location">Permitir localizacao</string>
+    <string name="location_unavailable">Localizacao indisponivel</string>
+    <string name="last_location_format">Ultima localizacao: %1$.5f, %2$.5f</string>
+    <string name="waiting_gps">A obter localizacao...</string>
+    <string name="map_ready">Mapa pronto</string>
+    <string name="enable_location">Ativa a localizacao para ver a tua posicao</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Entrar</string>
+    <string name="logout">Terminar sessao</string>
+    <string name="signup_button">Criar conta</string>
+    <string name="login_subtitle">Inicia sessao para continuares</string>
+    <string name="no_account">Ainda nao tens conta?</string>
+    <string name="status_default">Ultima localizacao: --</string>
+</resources>

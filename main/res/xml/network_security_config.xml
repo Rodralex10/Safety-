@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permitir tráfego HTTP para domínios prociv -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">www.prociv.pt</domain>
+        <domain includeSubdomains="true">prociv.pt</domain>
+        <domain includeSubdomains="true">prociv.gov.pt</domain>
+    </domain-config>
+    
+    <!-- Permitir tráfego HTTP para dados.gov.pt (caso necessário) -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">dados.gov.pt</domain>
+    </domain-config>
+</network-security-config>
+
